@@ -60,7 +60,7 @@ console.log("Повторное добавление id=20:", r.ok ? "OK" : `О�
 console.log("demoTasks остался:", demoTasks.map((t) => t.id).join(", "));
 printStats("demoTasks (не изменён)", demoTasks);
 
-// ======= ВАРИАНТ 8 =======
+//  ВАРИАНТ 8 
 console.log("\n ВАРИАНТ 8 (variantTasks) ");
 
 printStats("Исходный набор варианта 8", variantTasks);
